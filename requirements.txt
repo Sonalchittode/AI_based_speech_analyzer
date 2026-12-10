@@ -1,0 +1,26 @@
+# System packages first (Ubuntu/Debian):  sudo apt install espeak-ng ffmpeg
+# (Windows: install eSpeak NG from https://github.com/espeak-ng/espeak-ng/releases
+#  and set PHONEMIZER_ESPEAK_LIBRARY to the espeak-ng DLL path)
+#
+# Optional, for CMU phones + pause durations (as in the paper):
+#   git clone https://github.com/lingjzhu/charsiu
+#   export CHARSIU_PATH=/path/to/charsiu
+#   pip install -r charsiu/requirements.txt   (if it has one)
+
+torch
+transformers
+openai-whisper
+librosa
+phonemizer
+numpy
+openai
+streamlit>=1.39
+pandas
+
+langchain
+langchain-core
+
+langchain-google-genai
+google-generativeai
+
+python-dotenv
